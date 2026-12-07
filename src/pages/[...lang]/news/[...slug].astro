@@ -33,6 +33,7 @@ export async function getStaticPaths() {
                 props: {
                     lang: locale,
                     post,
+                    lastmod: post.data.date,
                 },
             });
         }

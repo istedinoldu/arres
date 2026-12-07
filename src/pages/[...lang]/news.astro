@@ -5,11 +5,21 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import SiteHeader from "../../components/SiteHeader.astro";
 import { LOCALES, UI_STRINGS, type Locale } from "../../i18n/ui";
 
-export function getStaticPaths() {
-  return LOCALES.map((locale) => ({
-    params: { lang: locale === "tr" ? undefined : locale },
-    props: { lang: locale },
-  }));
+export async function getStaticPaths() {
+  const paths = [];
+  for (const locale of LOCALES) {
+    const allNews = await getCollection("news", ({ data }) => data.locale === locale);
+    const sortedNews = allNews.sort(
+      (a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime(),
+    );
+    const lastmod = sortedNews.length > 0 ? sortedNews[0].data.date : "2026-11-01";
+
+    paths.push({
+      params: { lang: locale === "tr" ? undefined : locale },
+      props: { lang: locale, lastmod },
+    });
+  }
+  return paths;
 }
 
 const props = Astro.props as { lang?: Locale };

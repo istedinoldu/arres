@@ -24,6 +24,7 @@ export default defineConfig({
           fa: 'fa',
         },
       },
+      lastmod: new Date("2026-11-01"),
     }),
   ],
   vite: {

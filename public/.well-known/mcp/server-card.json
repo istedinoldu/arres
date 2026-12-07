@@ -1,0 +1,10 @@
+{
+  "name": "arres-mcp-server",
+  "version": "1.0.0",
+  "endpoint": "https://arres.com.tr/mcp",
+  "capabilities": {
+    "tools": {},
+    "resources": {},
+    "prompts": {}
+  }
+}

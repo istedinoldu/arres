@@ -1,0 +1,32 @@
+# Arres Mühendislik Makine
+
+Arres Mühendislik Makine İmalat İthalat İhracat Sanayi Ticaret Limited Şirketi
+
+## Hakkında
+
+İstanbul Kartal merkezli endüstriyel makine imalat, robotik otomasyon, CNC işleme ve revizyon çözümleri sunan bir mühendislik şirketidir. Halı makineleri fabrika otomasyonu, kapitone makineleri, özel makine imalatı ve plasmalazer kesme teknolojileri konusunda uzmanlaşmıştır.
+
+## İletişim
+
+- Adres: Yakacık Çarşı Mah. Kartal Cad. Kastelli Sanayi Sitesi C Blok No:64 İç Kapı No:59, Kartal / İstanbul
+- Telefon: +90 532 785 05 76
+- E-posta: info@arres.com.tr
+- Web: https://arres.com.tr
+
+## Hizmetler
+
+- Halı Makineleri Fabrika Otomasyonu & Tekstil
+- Özel Makine İmalatı
+- Robotik, Otomasyon ve Kontrol
+- CNC İşleme, Kalıp ve Revizyon
+
+## Dil Seçenekleri
+
+Türkçe (varsayılan), İngilizce, Rusça, Arapça, Farsça
+
+## Sayfalar
+
+- Anasayfa: /
+- Haberler: /news
+- İletişim: /contact
+- Gizlilik Politikası: /privacy

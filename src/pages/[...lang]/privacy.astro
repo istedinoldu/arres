@@ -6,7 +6,7 @@ import { LOCALES, UI_STRINGS, type Locale } from "../../i18n/ui";
 export function getStaticPaths() {
     return LOCALES.map((locale) => ({
         params: { lang: locale === "tr" ? undefined : locale },
-        props: { lang: locale },
+        props: { lang: locale, lastmod: "2026-11-01" },
     }));
 }
 
