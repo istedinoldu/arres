@@ -7,27 +7,27 @@ export const LOCALE_META: Record<Locale, { hrefLang: string; description: string
   tr: {
     hrefLang: 'tr',
     description:
-      'Arres Mühendislik Makine: Tuft halı makineleri, kapitone makineleri, özel makine imalatı, robotik otomasyon, talaşlı imalat ve revizyon çözümleri. İstanbul Halı İhracatçıları Birliği üyesi.',
+      'Arres Mühendislik Makine: Halı makineleri fabrika otomasyonu, kapitone makineleri, özel makine imalatı, robotik otomasyon, talaşlı imalat ve revizyon çözümleri. İstanbul Halı İhracatçıları Birliği üyesi.',
   },
   en: {
     hrefLang: 'en',
     description:
-      'Arres Engineering Machinery: Tufting carpet machines, quilting machines, custom industrial machinery, robotic automation, CNC machining, and overhaul solutions in Istanbul.',
+      'Arres Engineering Machinery: Carpet machinery factory automation, quilting machines, custom industrial machinery, robotic automation, CNC machining, and overhaul solutions in Istanbul.',
   },
   ru: {
     hrefLang: 'ru',
     description:
-      'Arres Mühendislik Makine: тафтинговые и стегальные машины, специальное машиностроение, роботизация, механообработка и модернизация оборудования.',
+      'Arres Mühendislik Makine: заводская автоматизация ковровых машин, стегальные машины, специальное машиностроение, роботизация, механообработка и модернизация оборудования.',
   },
   ar: {
     hrefLang: 'ar',
     description:
-      'Arres Mühendislik Makine: ماكينات السجاد التافتنج وماكينات اللحف وتصنيع الماكينات الخاصة والأتمتة والتشغيل الآلي في إسطنبول.',
+      'Arres Mühendislik Makine: أتمتة مصانع ماكينات السجاد وماكينات اللحف وتصنيع الماكينات الخاصة والأتمتة والتشغيل الآلي في إسطنبول.',
   },
   fa: {
     hrefLang: 'fa',
     description:
-      'Arres Mühendislik Makine: ماشین‌آلات فرش تافتینگ و لحاف‌دوزی، ساخت ماشین‌آلات ویژه، اتوماسیون و ماشین‌کاری صنعتی در استانبول.',
+      'Arres Mühendislik Makine: اتوماسیون کارخانه‌ای ماشین‌آلات فرش و لحاف‌دوزی، ساخت ماشین‌آلات ویژه، اتوماسیون و ماشین‌کاری صنعتی در استانبول.',
   },
 };
 
@@ -44,7 +44,7 @@ export const UI_STRINGS: Record<Locale, {
   tr: {
     siteTitle: 'Arres Mühendislik Makine',
     heroBadge: 'İstanbul Halı İhracatçıları Birliği Üyesi • CFE 2027 Salon 2 Stand 205',
-    featuredSpotlight: 'Tuft Halı Makineleri & Kapitone Sistemleri',
+    featuredSpotlight: 'Halı Makineleri Fabrika Otomasyonu & Kapitone Sistemleri',
     heroSubtitle:
       'Halı ve tekstil makinelerinden özel endüstriyel makinelere, robotik otomasyondan CNC talaşlı imalat ve revizyona kadar anahtar teslim mühendislik çözümleri.',
     groupLabel: 'Çalışma Grubu',
@@ -53,9 +53,9 @@ export const UI_STRINGS: Record<Locale, {
     groups: [
       {
         id: 'carpet-textile',
-        title: 'Halı, Tuft ve Tekstil Makineleri',
+        title: 'Halı Makineleri Fabrika Otomasyonu & Tekstil',
         items: [
-          'Tuft Halı Makineleri',
+          'Halı Makineleri Fabrika Otomasyonu',
           'Kapitone Makineleri',
           'Basınçlı Çorap Dikim Makineleri',
         ],
@@ -97,18 +97,18 @@ export const UI_STRINGS: Record<Locale, {
   en: {
     siteTitle: 'Arres Engineering Machinery',
     heroBadge: 'Carpet Exporters Association Member • CFE 2027 Hall 2 Booth 205',
-    featuredSpotlight: 'Tufting Carpet Machines & Quilting Systems',
+    featuredSpotlight: 'Carpet Machinery Factory Automation & Quilting Systems',
     heroSubtitle:
-      'Industrial engineering solutions spanning carpet and tufting machinery, custom machines, robotic automation, and precision CNC machining & overhaul.',
+      'Industrial engineering solutions spanning carpet machinery factory automation, custom machines, robotic automation, and precision CNC machining & overhaul.',
     groupLabel: 'Division',
     ctaText: 'Request Quote / Contact',
     nav: { home: 'Home', news: 'News', contact: 'Contact' },
     groups: [
       {
         id: 'carpet-textile',
-        title: 'Carpet, Tuft & Textile Machinery',
+        title: 'Carpet Machinery Factory Automation & Textile',
         items: [
-          'Tufting Carpet Machines',
+          'Carpet Machinery Factory Automation',
           'Quilting Machines',
           'Compression Sock Sewing Machines',
         ],
@@ -150,7 +150,7 @@ export const UI_STRINGS: Record<Locale, {
   ru: {
     siteTitle: 'Arres Mühendislik Makine',
     heroBadge: 'CFE Carpet & Flooring Expo 2027 • Зал 2, Стенд 205',
-    featuredSpotlight: 'Тафтинговые и стегальные машины',
+    featuredSpotlight: 'Автоматизация ковровых производств и стегальные машины',
     heroSubtitle:
       'Промышленные решения от коврового и текстильного оборудования до спецмашин, роботизации, ЧПУ-обработки и модернизации.',
     groupLabel: 'Направление',
@@ -161,7 +161,7 @@ export const UI_STRINGS: Record<Locale, {
         id: 'carpet-textile',
         title: 'Оборудование для ковров и текстиля',
         items: [
-          'Тафтинговые ковровые машины',
+          'Заводская автоматизация ковровых машин',
           'Стегальные машины',
           'Машины для пошива компрессионных носков',
         ],
@@ -203,7 +203,7 @@ export const UI_STRINGS: Record<Locale, {
   ar: {
     siteTitle: 'Arres Mühendislik Makine',
     heroBadge: 'معرض CFE 2027 • القاعة 2 - الجناح 205',
-    featuredSpotlight: 'ماكينات السجاد التافتنج وماكينات اللحف',
+    featuredSpotlight: 'أتمتة مصانع ماكينات السجاد وماكينات اللحف',
     heroSubtitle:
       'حلول هندسية صناعية تشمل ماكينات السجاد والنسيج، الماكينات الخاصة، الأتمتة الروبوتية، والتشغيل الآلي وإعادة التأهيل.',
     groupLabel: 'القسم',
@@ -212,9 +212,9 @@ export const UI_STRINGS: Record<Locale, {
     groups: [
       {
         id: 'carpet-textile',
-        title: 'ماكينات السجاد والتافتنج والنسيج',
+        title: 'أتمتة مصانع ماكينات السجاد والنسيج',
         items: [
-          'ماكينات السجاد التافتنج',
+          'أتمتة مصانع ماكينات السجاد',
           'ماكينات اللحف (الكابيتونيه)',
           'ماكينات خياطة الجوارب الضاغطة',
         ],
@@ -256,7 +256,7 @@ export const UI_STRINGS: Record<Locale, {
   fa: {
     siteTitle: 'Arres Mühendislik Makine',
     heroBadge: 'نمایشگاه CFE 2027 • سالن 2 - غرفه 205',
-    featuredSpotlight: 'ماشین‌آلات فرش تافتینگ و لحاف‌دوزی',
+    featuredSpotlight: 'اتوماسیون کارخانه‌ای ماشین‌آلات فرش و لحاف‌دوزی',
     heroSubtitle:
       'راهکارهای مهندسی صنعتی از ماشین‌آلات فرش و نساجی تا ماشین‌سازی ویژه، اتوماسیون رباتیک و ماشین‌کاری و بازسازی دقیق.',
     groupLabel: 'بخش تخصصی',
@@ -265,9 +265,9 @@ export const UI_STRINGS: Record<Locale, {
     groups: [
       {
         id: 'carpet-textile',
-        title: 'ماشین‌آلات فرش، تافتینگ و نساجی',
+        title: 'اتوماسیون کارخانه‌ای ماشین‌آلات فرش و نساجی',
         items: [
-          'ماشین‌آلات فرش تافتینگ',
+          'اتوماسیون کارخانه‌ای ماشین‌آلات فرش',
           'ماشین‌آلات لحاف‌دوزی (کاپیتونه)',
           'ماشین‌آلات دوخت جوراب‌های فشاری',
         ],
@@ -348,7 +348,7 @@ export const CONTACT_UI: Record<
 > = {
   tr: {
     subtitle:
-      'Tuft halı makineleri, kapitone sistemleri, özel makine imalatı, robotik otomasyon, CNC talaşlı imalat ve revizyon talepleriniz için bizimle iletişime geçebilirsiniz.',
+      'Halı makineleri fabrika otomasyonu, kapitone sistemleri, özel makine imalatı, robotik otomasyon, CNC talaşlı imalat ve revizyon talepleriniz için bizimle iletişime geçebilirsiniz.',
     detailsHeading: 'Kurumsal İletişim Bilgileri',
     departmentsHeading: 'Birimler ve İhracat',
     domesticTitle: 'Satış & Destek, Muhasebe, Yedek Parça İmalat',
@@ -368,7 +368,7 @@ export const CONTACT_UI: Record<
       { value: 'sales-support-spare-parts', label: 'Satış & Destek / Yedek Parça İmalat' },
       { value: 'export-sales', label: 'Export Sales (İhracat)' },
       { value: 'accounting', label: 'Muhasebe' },
-      { value: 'tuft-quilting-machinery', label: 'Tuft Halı & Kapitone Makineleri' },
+      { value: 'carpet-factory-automation', label: 'Halı Makineleri Fabrika Otomasyonu & Kapitone' },
       { value: 'custom-cnc-automation', label: 'Özel Makine / Otomasyon / CNC Revizyon' },
     ],
     messageLabel: 'Mesajınız / Teknik Detaylar',
@@ -380,7 +380,7 @@ export const CONTACT_UI: Record<
   },
   en: {
     subtitle:
-      'Get in touch with us for tufting carpet machines, quilting systems, custom machinery, robotic automation, CNC machining, and overhaul inquiries.',
+      'Get in touch with us for carpet machinery factory automation, quilting systems, custom machinery, robotic automation, CNC machining, and overhaul inquiries.',
     detailsHeading: 'Corporate Contact Details',
     departmentsHeading: 'Departments & Export',
     domesticTitle: 'Sales & Support, Accounting, Spare Parts Manufacturing',
@@ -400,7 +400,7 @@ export const CONTACT_UI: Record<
       { value: 'sales-support-spare-parts', label: 'Sales & Support / Spare Parts Manufacturing' },
       { value: 'export-sales', label: 'Export Sales' },
       { value: 'accounting', label: 'Accounting' },
-      { value: 'tuft-quilting-machinery', label: 'Tufting Carpet & Quilting Machines' },
+      { value: 'carpet-factory-automation', label: 'Carpet Machinery Factory Automation & Quilting' },
       { value: 'custom-cnc-automation', label: 'Custom Machinery / Automation / CNC Overhaul' },
     ],
     messageLabel: 'Message / Technical Details',
@@ -412,7 +412,7 @@ export const CONTACT_UI: Record<
   },
   ru: {
     subtitle:
-      'Свяжитесь с нами по вопросам тафтинговых и стегальных машин, спецмашин, роботизации, ЧПУ-обработки и модернизации оборудования.',
+      'Свяжитесь с нами по вопросам заводской автоматизации ковровых машин, стегальных систем, спецмашин, роботизации, ЧПУ-обработки и модернизации оборудования.',
     detailsHeading: 'Реквизиты и контакты',
     departmentsHeading: 'Направления и экспорт',
     domesticTitle: 'Продажи и поддержка, бухгалтерия, производство запчастей',
@@ -432,7 +432,7 @@ export const CONTACT_UI: Record<
       { value: 'sales-support-spare-parts', label: 'Продажи и поддержка / Запчасти' },
       { value: 'export-sales', label: 'Export Sales (Экспорт)' },
       { value: 'accounting', label: 'Бухгалтерия' },
-      { value: 'tuft-quilting-machinery', label: 'Тафтинговые и стегальные машины' },
+      { value: 'carpet-factory-automation', label: 'Заводская автоматизация ковровых машин и стегальные системы' },
       { value: 'custom-cnc-automation', label: 'Спецмашины / Автоматизация / ЧПУ' },
     ],
     messageLabel: 'Сообщение / Технические детали',
@@ -444,7 +444,7 @@ export const CONTACT_UI: Record<
   },
   ar: {
     subtitle:
-      'تواصل معنا بخصوص ماكينات السجاد التافتنج وماكينات اللحف وتصنيع الماكينات الخاصة والأتمتة والتشغيل الآلي وإعادة التأهيل.',
+      'تواصل معنا بخصوص أتمتة مصانع ماكينات السجاد وماكينات اللحف وتصنيع الماكينات الخاصة والأتمتة والتشغيل الآلي وإعادة التأهيل.',
     detailsHeading: 'بيانات التواصل الرسمية',
     departmentsHeading: 'الأقسام والمبيعات التصديرية',
     domesticTitle: 'المبيعات والدعم، المحاسبة، وتصنيع قطع الغيار',
@@ -464,7 +464,7 @@ export const CONTACT_UI: Record<
       { value: 'sales-support-spare-parts', label: 'المبيعات والدعم / تصنيع قطع الغيار' },
       { value: 'export-sales', label: 'Export Sales (التصدير)' },
       { value: 'accounting', label: 'المحاسبة' },
-      { value: 'tuft-quilting-machinery', label: 'ماكينات السجاد التافتنج واللحف' },
+      { value: 'carpet-factory-automation', label: 'أتمتة مصانع ماكينات السجاد واللحف' },
       { value: 'custom-cnc-automation', label: 'ماكينات خاصة / أتمتة / CNC' },
     ],
     messageLabel: 'الرسالة / التفاصيل الفنية',
@@ -476,7 +476,7 @@ export const CONTACT_UI: Record<
   },
   fa: {
     subtitle:
-      'برای دریافت مشاوره و استعلام درباره ماشین‌آلات فرش تافتینگ، لحاف‌دوزی، ماشین‌سازی ویژه، اتوماسیون، ماشین‌کاری CNC و بازسازی با ما در ارتباط باشید.',
+      'برای دریافت مشاوره و استعلام درباره اتوماسیون کارخانه‌ای ماشین‌آلات فرش، لحاف‌دوزی، ماشین‌سازی ویژه، اتوماسیون، ماشین‌کاری CNC و بازسازی با ما در ارتباط باشید.',
     detailsHeading: 'اطلاعات تماس رسمی شرکت',
     departmentsHeading: 'واحدها و صادرات',
     domesticTitle: 'فروش و پشتیبانی، حسابداری، ساخت قطعات یدکی',
@@ -496,7 +496,7 @@ export const CONTACT_UI: Record<
       { value: 'sales-support-spare-parts', label: 'فروش و پشتیبانی / ساخت قطعات یدکی' },
       { value: 'export-sales', label: 'Export Sales (صادرات)' },
       { value: 'accounting', label: 'حسابداری' },
-      { value: 'tuft-quilting-machinery', label: 'ماشین‌آلات فرش تافتینگ و لحاف‌دوزی' },
+      { value: 'carpet-factory-automation', label: 'اتوماسیون کارخانه‌ای ماشین‌آلات فرش و لحاف‌دوزی' },
       { value: 'custom-cnc-automation', label: 'ماشین‌سازی ویژه / اتوماسیون / CNC' },
     ],
     messageLabel: 'پیام / جزئیات فنی',
@@ -522,7 +522,7 @@ export const FOOTER_UI: Record<
 > = {
   tr: {
     tagline:
-      'Tuft halı makineleri, kapitone sistemleri, özel makine imalatı, robotik otomasyon ve CNC talaşlı imalat & revizyon çözümleri.',
+      'Halı makineleri fabrika otomasyonu, kapitone sistemleri, özel makine imalatı, robotik otomasyon ve CNC talaşlı imalat & revizyon çözümleri.',
     quickLinksHeading: 'Hızlı Erişim',
     divisionsHeading: 'Çalışma Grupları',
     contactHeading: 'Kurumsal İletişim',
@@ -532,7 +532,7 @@ export const FOOTER_UI: Record<
   },
   en: {
     tagline:
-      'Tufting carpet machines, quilting systems, custom industrial machinery, robotic automation, and CNC machining & overhaul solutions.',
+      'Carpet machinery factory automation, quilting systems, custom industrial machinery, robotic automation, and CNC machining & overhaul solutions.',
     quickLinksHeading: 'Quick Links',
     divisionsHeading: 'Divisions',
     contactHeading: 'Corporate Contact',
@@ -542,7 +542,7 @@ export const FOOTER_UI: Record<
   },
   ru: {
     tagline:
-      'Тафтинговые и стегальные машины, специальное машиностроение, роботизация, ЧПУ-обработка и модернизация оборудования.',
+      'Заводская автоматизация ковровых машин, стегальные системы, специальное машиностроение, роботизация, ЧПУ-обработка и модернизация оборудования.',
     quickLinksHeading: 'Навигация',
     divisionsHeading: 'Направления',
     contactHeading: 'Контакты',
@@ -552,7 +552,7 @@ export const FOOTER_UI: Record<
   },
   ar: {
     tagline:
-      'ماكينات السجاد التافتنج وماكينات اللحف، تصنيع الماكينات الخاصة، الأتمتة الروبوتية، والتشغيل الآلي وإعادة التأهيل.',
+      'أتمتة مصانع ماكينات السجاد وماكينات اللحف، تصنيع الماكينات الخاصة، الأتمتة الروبوتية، والتشغيل الآلي وإعادة التأهيل.',
     quickLinksHeading: 'روابط سريعة',
     divisionsHeading: 'الأقسام',
     contactHeading: 'بيانات التواصل',
@@ -562,7 +562,7 @@ export const FOOTER_UI: Record<
   },
   fa: {
     tagline:
-      'ماشین‌آلات فرش تافتینگ و لحاف‌دوزی، ساخت ماشین‌آلات ویژه، اتوماسیون رباتیک و ماشین‌کاری و بازسازی دقیق.',
+      'اتوماسیون کارخانه‌ای ماشین‌آلات فرش و لحاف‌دوزی، ساخت ماشین‌آلات ویژه، اتوماسیون رباتیک و ماشین‌کاری و بازسازی دقیق.',
     quickLinksHeading: 'دسترسی سریع',
     divisionsHeading: 'بخش‌های تخصصی',
     contactHeading: 'تماس با ما',

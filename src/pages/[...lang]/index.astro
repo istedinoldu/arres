@@ -5,6 +5,7 @@ import HeroSection from "../../components/HeroSection.astro";
 import ShowcaseSplitSection from "../../components/ShowcaseSplitSection.astro";
 import WorkingGroupsSection from "../../components/WorkingGroupsSection.astro";
 import LatestNewsSection from "@/components/LatestNewsSection.astro";
+import ExpoPopup from "../../components/ExpoPopup.astro";
 import { LOCALES, UI_STRINGS, type Locale } from "../../i18n/ui";
 
 export function getStaticPaths() {
@@ -28,4 +29,6 @@ const t = UI_STRINGS[lang];
     <WorkingGroupsSection lang={lang} />
     <LatestNewsSection lang={lang} limit={3} variant="light" />
   </main>
+
+  <ExpoPopup lang={lang} />
 </BaseLayout>

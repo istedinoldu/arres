@@ -1,0 +1,132 @@
+---
+import { Image } from "astro:assets";
+import cfe2027Img from "../assets/news/arres-cfe-2027.jpg";
+import type { Locale } from "../i18n/ui";
+
+interface Props {
+    lang: Locale;
+}
+
+const { lang } = Astro.props;
+const prefix = lang === "tr" ? "" : `/${lang}`;
+const isRtl = lang === "ar" || lang === "fa";
+const expoHref = `${prefix}/news/${lang}/arres-cfe-2027`;
+
+const COPY: Record<
+    Locale,
+    {
+        dialogLabel: string;
+        closeLabel: string;
+        imageAlt: string;
+    }
+> = {
+    tr: {
+        dialogLabel: "CFE Carpet & Flooring Expo 2027 Duyurusu",
+        closeLabel: "Kapat",
+        imageAlt: "Arres Mühendislik Makine CFE Carpet & Flooring Expo 2027 Salon 2 Stand 205",
+    },
+    en: {
+        dialogLabel: "CFE Carpet & Flooring Expo 2027 Announcement",
+        closeLabel: "Close",
+        imageAlt: "Arres Mühendislik Makine CFE Carpet & Flooring Expo 2027 Hall 2 Booth 205",
+    },
+    ru: {
+        dialogLabel: "Анонс CFE Carpet & Flooring Expo 2027",
+        closeLabel: "Закрыть",
+        imageAlt: "Arres Mühendislik Makine на CFE Carpet & Flooring Expo 2027 Зал 2 Стенд 205",
+    },
+    ar: {
+        dialogLabel: "إعلان معرض CFE Carpet & Flooring Expo 2027",
+        closeLabel: "إغلاق",
+        imageAlt: "أريس للهندسة والماكينات في معرض CFE Carpet & Flooring Expo 2027 القاعة 2 الجناح 205",
+    },
+    fa: {
+        dialogLabel: "اطلاعیه نمایشگاه CFE Carpet & Flooring Expo 2027",
+        closeLabel: "بستن",
+        imageAlt: "آرس مهندسی ماکینه در نمایشگاه CFE Carpet & Flooring Expo 2027 سالن ۲ غرفه ۲۰۵",
+    },
+};
+
+const t = COPY[lang];
+---
+
+<div
+    id="arres-expo-popup"
+    dir={isRtl ? "rtl" : "ltr"}
+    role="dialog"
+    aria-modal="true"
+    aria-label={t.dialogLabel}
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 p-4 backdrop-blur-sm"
+>
+    <div
+        class="relative w-full max-w-2xl overflow-hidden rounded-2xl border border-amber-500/40 bg-[#060b19] shadow-2xl"
+    >
+        <button
+            id="arres-expo-popup-close"
+            type="button"
+            aria-label={t.closeLabel}
+            class="absolute top-3 right-3 z-10 flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-white/20 bg-slate-950/80 text-lg font-bold text-white shadow-lg transition-colors hover:border-amber-400 hover:bg-amber-400 hover:text-slate-950"
+        >
+            &times;
+        </button>
+
+        <a href={expoHref} class="block">
+            <Image
+                src={cfe2027Img}
+                alt={t.imageAlt}
+                widths={[640, 960, 1280]}
+                sizes="(max-width: 768px) 92vw, 672px"
+                class="block h-auto max-h-[85vh] w-full object-contain"
+                loading="eager"
+            />
+        </a>
+    </div>
+</div>
+
+<script is:inline>
+    (() => {
+        const STORAGE_KEY = "arres_cfe_2027_popup_dismissed";
+        const modal = document.getElementById("arres-expo-popup");
+        const closeBtn = document.getElementById("arres-expo-popup-close");
+        if (!modal || !closeBtn) return;
+
+        const openModal = () => {
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+            document.body.style.overflow = "hidden";
+        };
+
+        const closeModal = () => {
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+            document.body.style.overflow = "";
+            try {
+                window.sessionStorage.setItem(STORAGE_KEY, "1");
+            } catch {
+                // ignore storage errors
+            }
+        };
+
+        try {
+            if (!window.sessionStorage.getItem(STORAGE_KEY)) {
+                openModal();
+            }
+        } catch {
+            openModal();
+        }
+
+        closeBtn.addEventListener("click", closeModal);
+
+        modal.addEventListener("click", (event) => {
+            if (event.target === modal) {
+                closeModal();
+            }
+        });
+
+        document.addEventListener("keydown", (event) => {
+            if (event.key === "Escape" && !modal.classList.contains("hidden")) {
+                closeModal();
+            }
+        });
+    })();
+</script>
