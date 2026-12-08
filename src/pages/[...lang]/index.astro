@@ -6,13 +6,11 @@ import ShowcaseSplitSection from "../../components/ShowcaseSplitSection.astro";
 import WorkingGroupsSection from "../../components/WorkingGroupsSection.astro";
 import LatestNewsSection from "@/components/LatestNewsSection.astro";
 import ExpoPopup from "../../components/ExpoPopup.astro";
-import { LOCALES, UI_STRINGS, type Locale } from "../../i18n/ui";
+import { UI_STRINGS, type Locale } from "../../i18n/ui";
+import { getLocaleStaticPaths } from "../../utils/localePaths";
 
 export function getStaticPaths() {
-  return LOCALES.map((locale) => ({
-    params: { lang: locale === "tr" ? undefined : locale },
-    props: { lang: locale, lastmod: "2026-11-01" },
-  }));
+  return getLocaleStaticPaths();
 }
 
 const props = Astro.props as { lang?: Locale };

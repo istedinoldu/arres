@@ -1,6 +1,6 @@
 ---
 import { Image } from "astro:assets";
-import { getCollection } from "astro:content";
+import { getCollection, type CollectionEntry } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import SiteHeader from "../../components/SiteHeader.astro";
 import { LOCALES, UI_STRINGS, type Locale } from "../../i18n/ui";
@@ -16,25 +16,22 @@ export async function getStaticPaths() {
 
     paths.push({
       params: { lang: locale === "tr" ? undefined : locale },
-      props: { lang: locale, lastmod },
+      props: { lang: locale, lastmod, sortedNews },
     });
   }
   return paths;
 }
 
-const props = Astro.props as { lang?: Locale };
+const props = Astro.props as { lang?: Locale; sortedNews: CollectionEntry<"news">[] };
 const lang: Locale = props.lang && props.lang in UI_STRINGS ? props.lang : "tr";
 const t = UI_STRINGS[lang];
 const prefix = lang === "tr" ? "" : `/${lang}`;
 const isRtl = lang === "ar" || lang === "fa";
 
+const sortedNews = props.sortedNews;
+
 const toPostSlug = (rawId: string) =>
   rawId.replace(/\.(md|mdx)$/i, "").replace(/^\/+|\/+$/g, "");
-
-const allNews = await getCollection("news", ({ data }) => data.locale === lang);
-const sortedNews = allNews.sort(
-  (a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime(),
-);
 
 const badgeMap: Record<Locale, string> = {
   tr: "VERİ BANKASI & HABERLER",

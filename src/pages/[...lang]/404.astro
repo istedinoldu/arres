@@ -1,13 +1,11 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import SiteHeader from "../../components/SiteHeader.astro";
-import { LOCALES, UI_STRINGS, type Locale } from "../../i18n/ui";
+import { UI_STRINGS, type Locale } from "../../i18n/ui";
+import { getLocaleStaticPaths } from "../../utils/localePaths";
 
 export function getStaticPaths() {
-  return LOCALES.map((locale) => ({
-    params: { lang: locale === "tr" ? undefined : locale },
-    props: { lang: locale, lastmod: "2026-11-01" },
-  }));
+  return getLocaleStaticPaths();
 }
 
 const props = Astro.props as { lang?: Locale };
